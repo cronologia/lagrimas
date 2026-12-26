@@ -1504,6 +1504,30 @@
       "publisher": "Vozes",
       "publisherNote": "A printed novena and litany of this devotion by Elam de Almeida Pimentel (Vozes, 2023, 32 pp., ISBN 9786557139509), from a mainstream Catholic publisher. Cited for its existence and its bibliographic details, which is all that was established: the booklet itself was not consulted, and the record consulted is a bookseller's catalogue entry rather than the publisher's own page. It matters here because it means a novena of this devotion already has a published text, which the arrangement on this site is not and does not replace.",
       "type": "book"
+    },
+    {
+      "id": "arqcampinas-prot107-2023",
+      "title": "Nota aos sacerdotes, diáconos, religiosos e religiosas, leigos e leigas da Arquidiocese de Campinas (Prot. 107/2023)",
+      "url": "https://www.arquidiocesecampinas.com.br/wp-content/uploads/2023/06/NOTA-N.-SRA.-DAS-L%C3%81GRIMAS-E-CRIA%C3%87%C3%83O-DA-COMISS%C3%83O.pdf",
+      "publisher": "Arquidiocese de Campinas",
+      "publisherNote": "Primary diocesan document: one scanned page signed by Archbishop João Inácio Müller, Prot. 107/2023, dated 16 June 2023, the same day as the decree creating the study commission. Read in full on 26 December 2026. It calls “Virgo Lacrimarum” an invocation officially recognised by the Church since the 13th century, and says the study commission is the archdiocese's only official initiative. It does not mention the reported apparitions, the chaplet or the Holy Office ruling of 1935, and it refers to Sister Amália without naming her.",
+      "type": "official"
+    },
+    {
+      "id": "rbhr-moura-2025",
+      "title": "Visões e devoções marianas na Diocese de Campinas: Amália de Jesus Flagelado e Benedetta Mello (1928–1937)",
+      "url": "https://periodicoseletronicos.ufma.br/index.php/rbhr/article/view/27158",
+      "publisher": "Revista Brasileira de História das Religiões (UFMA)",
+      "publisherNote": "Peer-reviewed academic article by Carlos André Silva de Moura, v. 18, n. 53, May–Aug 2025, in the same issue as Santos's 2025 study. It transcribes papers of the apostolic nunciature in Brazil held in the Vatican Apostolic Archive (busta 269, fascicles 1679–1681) and prints the Italian of the letters in its notes. It is this dataset's source for the wording of the Holy Office ruling of 23 January 1935, the letter of 25 March 1935 that communicated it and the renewal of 25 February 1937. Read in full; the archive folios themselves were not seen.",
+      "type": "academic"
+    },
+    {
+      "id": "unisantos-lopes-2021",
+      "title": "O Colégio Casa de Nossa Senhora em Santos-SP (1933-1947): os caminhos da educação primária e profissionalizante",
+      "url": "https://tede.unisantos.br/bitstream/tede/7403/1/Jo%C3%A3o%20Pereira%20Lopes.pdf",
+      "publisher": "Universidade Católica de Santos (UNISANTOS)",
+      "publisherNote": "Master's dissertation in education by João Pereira Lopes, 2021, on a school run by the Missionárias de Jesus Crucificado in Santos. It quotes two records from inside the congregation on the suppression of the devotion: the 1935 Livro Tombo of the Santos house (f. 31v) and the congregation's own 1998 history (p. 89). It also carries that history's account of the first sisters. The pages cited here (pp. 38–41 and 81–84) were read; the two records it quotes were not seen.",
+      "type": "academic"
     }
   ]
 }
