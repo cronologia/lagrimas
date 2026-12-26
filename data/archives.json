@@ -1,6 +1,6 @@
 {
   "generatedBy": "scripts/archive-refs.js",
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-26",
   "snapshots": {
     "https://apostoladolagrimasbrasil.org/dom-barreto/": {
       "refId": "apostolado-dom-barreto",
@@ -80,6 +80,12 @@
       "timestamp": "20260908022455",
       "checkedAt": "2026-09-08"
     },
+    "https://periodicoseletronicos.ufma.br/index.php/rbhr/article/view/27158": {
+      "refId": "rbhr-moura-2025",
+      "archiveUrl": "https://web.archive.org/web/20260115233709/https://periodicoseletronicos.ufma.br/index.php/rbhr/article/view/27158",
+      "timestamp": "20260115233709",
+      "checkedAt": "2026-12-26"
+    },
     "https://periodicoseletronicos.ufma.br/index.php/rbhr/article/view/27185": {
       "refId": "rbhr-santos-2025",
       "archiveUrl": "https://web.archive.org/web/20251214141838/https://periodicoseletronicos.ufma.br/index.php/rbhr/article/view/27185",
@@ -109,6 +115,12 @@
       "archiveUrl": "https://web.archive.org/web/20260824073216/https://santuario.cancaonova.com/nossasenhora/nossa-senhora-das-lagrimas-historia-coroa/",
       "timestamp": "20260824073216",
       "checkedAt": "2026-08-24"
+    },
+    "https://tede.unisantos.br/bitstream/tede/7403/1/Jo%C3%A3o%20Pereira%20Lopes.pdf": {
+      "refId": "unisantos-lopes-2021",
+      "archiveUrl": "https://web.archive.org/web/20260103194929/https://tede.unisantos.br/bitstream/tede/7403/1/Jo%C3%A3o%20Pereira%20Lopes.pdf",
+      "timestamp": "20260103194929",
+      "checkedAt": "2026-12-26"
     },
     "https://www.acidigital.com/noticia/55440/comissao-estudara-odor-de-santidade-de-irma-amalia-de-jesus-flagelado": {
       "refId": "acidigital-comissao-2023",
