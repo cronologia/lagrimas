@@ -137,6 +137,7 @@
   ],
   "events": [
     {
+      "id": "birth-of-amalia-aguirre",
       "year": 1901,
       "date": "1901-07-22",
       "dateVerified": true,
@@ -150,6 +151,7 @@
       ]
     },
     {
+      "id": "aguirre-family-emigrates-to-brazil",
       "year": 1919,
       "date": "1919",
       "dateVerified": true,
@@ -165,6 +167,7 @@
       ]
     },
     {
+      "id": "founding-of-the-instituto-das-missionarias",
       "year": 1928,
       "date": "1928-05-03",
       "dateVerified": true,
@@ -180,6 +183,7 @@
       ]
     },
     {
+      "id": "reported-stigmata-are-shown-to-a-select-group",
       "year": 1928,
       "date": "1928-11-25",
       "dateVerified": false,
@@ -193,6 +197,7 @@
       ]
     },
     {
+      "id": "bishop-barreto-tells-the-press-the-case",
       "year": 1928,
       "date": "1928-11-17",
       "dateVerified": true,
@@ -206,6 +211,7 @@
       ]
     },
     {
+      "id": "apostolic-nuncio-visits-campinas",
       "year": 1929,
       "date": "1929-05",
       "dateVerified": false,
@@ -220,6 +226,7 @@
       ]
     },
     {
+      "id": "reported-apparition-of-jesus-jesus-manietado",
       "year": 1929,
       "date": "1929-11-08",
       "dateVerified": false,
@@ -233,6 +240,7 @@
       ]
     },
     {
+      "id": "reported-apparition-of-mary-as-nossa-senhora",
       "year": 1930,
       "date": "1930-03-08",
       "dateVerified": false,
@@ -248,6 +256,7 @@
       ]
     },
     {
+      "id": "reported-second-marian-apparition",
       "year": 1930,
       "date": "1930-04-08",
       "dateVerified": false,
@@ -262,6 +271,7 @@
       ]
     },
     {
+      "id": "reported-episcopal-recognition-and-imprimatur",
       "year": 1931,
       "date": "1931-03-08",
       "dateVerified": false,
@@ -277,6 +287,7 @@
       ]
     },
     {
+      "id": "sister-amalia-makes-perpetual-vows",
       "year": 1931,
       "date": "1931-12-08",
       "dateVerified": false,
@@ -291,6 +302,7 @@
       ]
     },
     {
+      "id": "imprimatur-for-liccoes-de-jesus-victima",
       "year": 1933,
       "date": "1933",
       "dateVerified": false,
@@ -303,6 +315,7 @@
       ]
     },
     {
+      "id": "reported-episcopal-declaration-on-the-devotion",
       "year": 1934,
       "date": "1934-02-20",
       "dateVerified": false,
@@ -318,6 +331,7 @@
       ]
     },
     {
+      "id": "death-of-bishop-francisco-de-campos-barreto",
       "year": 1941,
       "date": "1941-08-22",
       "dateVerified": true,
@@ -330,6 +344,7 @@
       ]
     },
     {
+      "id": "decretum-laudis-for-the-missionarias-de-jesus",
       "year": 1952,
       "date": "1952",
       "dateVerified": true,
@@ -342,6 +357,7 @@
       ]
     },
     {
+      "id": "death-of-sister-amalia-de-jesus-flagelado",
       "year": 1977,
       "date": "1977-04-18",
       "dateVerified": false,
@@ -358,6 +374,7 @@
       ]
     },
     {
+      "id": "archdiocese-of-campinas-creates-study-commission",
       "year": 2023,
       "date": "2023-06-16",
       "dateVerified": true,
@@ -370,6 +387,7 @@
       ]
     },
     {
+      "id": "diocese-of-campinas-is-erected",
       "year": 1908,
       "date": "1908-06-07",
       "dateVerified": true,
@@ -383,6 +401,7 @@
       ]
     },
     {
+      "id": "maria-villac-gathers-the-association",
       "year": 1917,
       "date": "1917",
       "dateVerified": true,
@@ -396,6 +415,7 @@
       ]
     },
     {
+      "id": "francisco-de-campos-barreto-is-installed",
       "year": 1920,
       "date": "1920-11-14",
       "dateVerified": true,
@@ -408,6 +428,7 @@
       ]
     },
     {
+      "id": "maria-villac-accepts-the-bishops-proposal",
       "year": 1927,
       "date": "1927-09-29",
       "dateVerified": true,
@@ -423,6 +444,7 @@
       ]
     },
     {
+      "id": "amalia-aguirre-receives-the-novices-habit",
       "year": 1928,
       "date": "1928-05-11",
       "dateVerified": true,
@@ -435,6 +457,7 @@
       ]
     },
     {
+      "id": "institutes-own-periodical-publishes-the-account",
       "year": 1929,
       "date": "1929",
       "dateVerified": false,
@@ -449,6 +472,7 @@
       ]
     },
     {
+      "id": "imprimatur-of-bishop-barreto-for-the-chaplet",
       "year": 1932,
       "date": "1932-03-08",
       "dateVerified": true,
@@ -461,6 +485,7 @@
       ]
     },
     {
+      "id": "barreto-prefaces-the-first-book-on-the-visions",
       "year": 1934,
       "date": "1934",
       "dateVerified": true,
@@ -474,6 +499,7 @@
       ]
     },
     {
+      "id": "approvals-of-the-chaplet-by-bishops-abroad",
       "year": 1935,
       "date": "1935-03/07",
       "dateVerified": true,
@@ -485,6 +511,7 @@
       ]
     },
     {
+      "id": "santos-places-the-withdrawal-of-the-devotion",
       "year": 1941,
       "date": "1941-12-31",
       "dateVerified": false,
@@ -499,6 +526,7 @@
       ]
     },
     {
+      "id": "sister-amalia-moves-to-taubate-and-founds-a-new",
       "year": 1953,
       "date": "1953",
       "dateVerified": true,
@@ -511,6 +539,7 @@
       ]
     },
     {
+      "id": "madre-maria-villac-among-the-founders",
       "year": 1954,
       "date": "1954",
       "dateVerified": false,
@@ -523,6 +552,7 @@
       ]
     },
     {
+      "id": "death-of-madre-maria-villac",
       "year": 1984,
       "date": "1984-03-01",
       "dateVerified": false,
@@ -553,6 +583,7 @@
       ]
     },
     {
+      "id": "archbishop-publishes-a-note-on-the-title-virgo",
       "year": 2023,
       "date": "2023-06-16",
       "dateVerified": true,
@@ -566,6 +597,7 @@
       ]
     },
     {
+      "id": "sister-amalias-notebooks-and-a-full-biography",
       "year": 2023,
       "date": "2023-09",
       "dateVerified": false,
@@ -581,6 +613,7 @@
       ]
     },
     {
+      "id": "holy-office-finds-no-supernatural-character",
       "year": 1935,
       "date": "1935-01-23",
       "dateVerified": true,
@@ -594,6 +627,7 @@
       ]
     },
     {
+      "id": "holy-office-renews-the-ruling-and-calls",
       "year": 1937,
       "date": "1937-02-25",
       "dateVerified": true,
@@ -608,6 +642,7 @@
   ],
   "figures": [
     {
+      "id": "amalia-aguirre-sister-amalia-de-jesus-flagelado",
       "name": "Amália Aguirre (Sister Amália de Jesus Flagelado)",
       "role": "Reported visionary and stigmatic; member of the first group of the Instituto das Missionárias de Jesus Crucificado (1928). Her reported stigmata (1928) and apparitions (1929–1930) are the origin of the Chaplet of Tears devotion. Since 16 June 2023 an archdiocesan study commission examines her possible \"odor of sanctity\" with a view to the possible opening of a beatification cause.",
       "dates": "1901–1977",
@@ -619,6 +654,7 @@
       ]
     },
     {
+      "id": "francisco-de-campos-barreto",
       "name": "Francisco de Campos Barreto",
       "role": "Second diocesan bishop of Campinas (appointed 30 July 1920, installed 14 November 1920, died in office 1941); previously bishop of Pelotas (1911–1920). Founder, with Maria Villac, of the Instituto das Missionárias de Jesus Crucificado (1928). Contemporary critics accused him of promoting the Amália case (the Unicamp account records Dr. Sousa Ribeiro's accusation); devotional literature credits him with recognizing the phenomena and authorizing the devotion's publications in 1931 — a document not located here.",
       "dates": "1877–1941",
@@ -630,6 +666,7 @@
       ]
     },
     {
+      "id": "maria-villac-madre-maria-do-calvario",
       "name": "Maria Villac (Madre Maria do Calvário)",
       "role": "Foundress and lifelong superior general of the Instituto das Missionárias de Jesus Crucificado; led the association from which the congregation grew, accepted Bishop Barreto's proposal to turn it into a congregation on 29 September 1927, and was among the founders of the Conferência dos Religiosos do Brasil in 1954. Born in Campinas on 26 February 1894; the congregation's published history gives her death as 1 March 1984; Moura (2025) and Raphael Tonon give 1978.",
       "dates": "1894–1978 / 1984 (?)",
@@ -642,6 +679,7 @@
       ]
     },
     {
+      "id": "joao-inacio-muller",
       "name": "João Inácio Müller",
       "role": "Archbishop Metropolitan of Campinas; signed the 16 June 2023 decree creating the Study Commission \"Ir. Amália de Jesus Flagelado\".",
       "country": "Brazil",
@@ -1387,6 +1425,7 @@
       ]
     }
   ],
+  "sourcing": {},
   "references": [
     {
       "id": "decreto-comissao-2023",

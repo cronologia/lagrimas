@@ -11,11 +11,11 @@
     },
     "renderReference": {
       "reason": "an explicitValue option: a subpage lists only the sources it cites, numbered with their site-wide numbers",
-      "base": "08cd5974ef60"
+      "base": "c8d02cdcdd02"
     },
     "renderPage": {
       "reason": "stylesheet and river.js paths by route depth; links to the declared subpages at the end of the nav",
-      "base": "4ba34932b541"
+      "base": "fde8750944c2"
     },
     "main": {
       "reason": "writes the subpages (the `pages` key: chaplet, novena) for each locale and adds their routes to the sitemap",
