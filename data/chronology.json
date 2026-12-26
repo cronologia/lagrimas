@@ -6,23 +6,23 @@
     "language": "en",
     "layout": "river",
     "siteUrl": "https://cronologia.github.io/lagrimas/",
-    "lastUpdated": "2026-09-08",
+    "lastUpdated": "2026-12-26",
     "dataQualityNote": "Work-in-progress dataset compiled from public sources (see references). The apparitions are recorded as REPORTED events: the dataset states who reported what and when, and what Church authorities have ruled and when — it does not assert the supernatural claims as fact. The scope now runs wider than the reported events themselves, carrying the founding of the congregation and the state of the diocese before them and the congregation's growth, the spread of the devotion, the visionary's later life and the 2023 commission after them. Reported cures and wonders are recorded only as ACCOUNTS — that something was reported, by whom, and when first attested — never as events that happened, and they carry no rung on the approval ladder. Contested claims are attributed to their authors; dates not yet verified against a primary source are flagged with a ? mark. Much of the devotional literature on this subject is derivative and cites no documents, and the recent video commentary comes from a single speaker who also sits on the archdiocesan study commission; the provenance notes on each reference say so. Corrections against primary sources are welcome."
   },
   "approvalLadder": {
-    "note": "Each rung is a separate act by a separate authority, about a separate object. The page records what each one did and when, citing the act; it does not add them up, and there is no overall verdict to report. For Campinas the finding is an absence: no judgment by any Church authority on the apparitions themselves has been located, in devotional, institutional or academic sources. The one primary Church document in this dataset — the Archdiocese of Campinas decree of 16 June 2023 (Livro XXXII dos Atos de Governo, Prot. 106) — creates a commission to study Sister Amália's possible odor of sanctity with a view to the possible opening of a beatification cause. It concerns one person's cause, says nothing whatever about the reported apparitions, and is therefore not a rung on this ladder.",
+    "note": "Each rung is a separate act by a separate authority, about a separate object. The page records what each one did and when, citing the act; it does not add them up. For Campinas, the one ruling located on the reported revelations is Roman and negative: on 23 January 1935 the Holy Office found no supernatural character in them and reproved the new devotion “as it is proposed”. It is the last rung below. The archdiocesan decree of 16 June 2023 (Prot. 106) is not a rung: it creates a commission to study Sister Amália's possible odor of sanctity and says nothing about the reported apparitions.",
     "stages": [
       {
         "label": "Local inquiry in Campinas",
-        "when": "1928–1930",
-        "status": "not-found",
+        "when": "from 1928; end date not given",
+        "status": "inconclusive",
         "who": "Diocese of Campinas under Bishop Francisco de Campos Barreto",
-        "outcome": "The 1917 Code of Canon Law provided for a diocesan tribunal to examine reported miracles, and required prudence, silence, and verification by suitable persons appointed by the ecclesiastical authority before anything was published. The bishop did enforce the silence — he closed access to Sister Amália and turned journalists away — but no canonically constituted commission, tribunal or appointed investigator appears in any source consulted. The investigations the newspapers called \"inquéritos\" were run by the press, by physicians and by clergy of several denominations, not by the diocese. Santos reads Barreto's own conduct as the reverse of the canonical path: rather than notify Rome and keep silent, he became a public promoter of the events.",
-        "noDocument": "Searched: the recitals of the 2023 archdiocesan decree, the Archdiocese of Campinas website, the congregation's own published history (which, as consulted on 5 August 2026, does not mention Sister Amália or the apparitions at all), the Centro de Memória da Unicamp account of the case, and Santos's 2025 study, which works from the contemporary São Paulo press. None names a diocesan body charged with judging the phenomena. Any such record would sit in the acts of government held at the archdiocesan archive in Campinas (Cúria Metropolitana), which was not consulted for this dataset.",
+        "outcome": "Santos (2019) describes a diocesan inquiry into the visions: statements taken from the visionary by religious authorities, “bishops or priests designated by them”. His 2025 article adds that Sister Amália ended in seclusion and that “o processo foi encerrado” (the process was closed), without a date or a result. No finding by the diocese is quoted in any source consulted. The bishop also acted in public as a promoter of the case. On 23 November 1928 the nuncio told him to make no more statements about it, to suspend the publication of the sister's meditations and the distribution of objects of hers, and asked whether he had informed the Holy Office. Moura (2025) writes that Barreto went on giving interviews and publicising the events.",
+        "noDocument": "The records of the inquiry were not seen, and neither article by Santos says who was appointed to it or what it concluded. Any such record would be in the archdiocesan archive in Campinas (Cúria Metropolitana), which was not consulted.",
         "sources": [
+          "rde-santos-2019",
           "rbhr-santos-2025",
-          "unicamp-cmu-amalia",
-          "mjc-nossa-historia"
+          "rbhr-moura-2025"
         ]
       },
       {
@@ -30,8 +30,8 @@
         "when": "reported 8 March 1931",
         "status": "reported-undocumented",
         "who": "Dom Francisco de Campos Barreto, bishop of Campinas 1920–1941",
-        "outcome": "Devotional literature, followed by the Portuguese and English Wikipedia articles, states that on 8 March 1931 Barreto recognized the veracity of Sister Amália's stigmata and apparitions. No source consulted reproduces that act, quotes it, or gives an archival reference for it, and the 2023 archdiocesan decree does not mention it. What is documented is different in kind: in November 1928 Barreto told the São Paulo press that the case was a true stigmatization and \"miraculous\". An opinion given to a newspaper — which Santos reads as out of step with the canonical norms then in force — is not a judgment on an apparition. Since this rung was written a second study by the same historian (Santos 2019) has been located. It dates Barreto's imprimatur for the chaplet and the medal to 8 March 1932 — the same day and month as the reported act, one year later — and records nothing at all for 8 March 1931. It does not describe any act of his recognising the apparitions, on that date or on any other.",
-        "noDocument": "No text, protocol number or archival reference for an 8 March 1931 act was located in any source consulted, devotional, institutional or academic; the sources that carry the claim cite no document and repeat one another. It would be found, if it exists, among the acts of government of the then Diocese of Campinas, in the archdiocesan archive at the Cúria Metropolitana de Campinas, which was not consulted here. That remains true after Santos (2019): he supplies a date for the act on the DEVOTION and none for an act on the APPARITIONS, and reproduces neither. Three devotional videos recorded in the 2020s by Raphael Tonon restate an episcopal approval and add that a report by a Vatican-appointed investigator on the case was found in the Vatican Apostolic Archive; no protocol number, date or text was given for it, and it is treated here as a lead for that archive rather than as evidence. Searched again on 6 August 2026, with the bishop's name as the lead rather than the apparition's, and the result strengthens this rung instead of moving it. The claim is everywhere — devotional sites and both Wikipedias give 8 March 1931 and the formula \"recognized the veracity of the stigmata and the apparitions\" almost word for word, which is the signature of a single upstream text being copied rather than of independent attestation. Two sources that would carry the document if anyone did were checked directly: the Brazilian apostolate of the devotion, on its own dedicated page about Dom Barreto, presents him as the Institute's founding father and says nothing whatever about an approval of the apparitions; and the Missionários das Lágrimas history attributes to him testimony about the graces obtained through the Chaplet — the devotion's fruits — and no act on the apparitions. Neither omission proves the act never happened. Both mean that after three rounds of searching, the only Barreto acts anyone can date, cite or quote are acts on the devotion and its printed texts. Nothing here denies that the bishop believed the case: the rung below records that he said so in the press in 1928, gave the imprimatur for the chaplet and the medal, and wrote the preface to the 1933 volume himself. What is missing is the document, and the Livro dos Atos de Governo at the Cúria Metropolitana de Campinas is where it would be.",
+        "outcome": "Devotional literature, followed by the Portuguese and English Wikipedia articles, states that on 8 March 1931 Barreto recognized the veracity of Sister Amália's stigmata and apparitions. No source consulted reproduces that act, quotes it, or gives an archival reference for it, and the 2023 archdiocesan decree does not mention it. What is documented is different in kind: in November 1928 Barreto told the São Paulo press that the case was a true stigmatization and \"miraculous\". An opinion given to a newspaper — which Santos reads as out of step with the canonical norms then in force — is not a judgment on an apparition. Since this rung was written a second study by the same historian (Santos 2019) has been located. It dates Barreto's imprimatur for the chaplet and the medal to 8 March 1932 — the same day and month as the reported act, one year later — and records nothing at all for 8 March 1931. Its abstract says in passing that Barreto “recognised the visions”, but the article names no act, date or document of recognition.",
+        "noDocument": "No text, protocol number or archival reference for an 8 March 1931 act was located in any source consulted, devotional, institutional or academic; the sources that carry the claim cite no document and repeat one another. It would be found, if it exists, among the acts of government of the then Diocese of Campinas, in the archdiocesan archive at the Cúria Metropolitana de Campinas, which was not consulted here. That remains true after Santos (2019): he supplies a date for the act on the DEVOTION and none for an act on the APPARITIONS, and reproduces neither. Three devotional videos recorded in the 2020s by Raphael Tonon restate an episcopal approval and add that a report by a Vatican-appointed investigator on the case was found in the Vatican Apostolic Archive; no protocol number, date or text was given for it. The papers since published from that archive (Moura 2025) record a negative Roman ruling, set out on the last rung. Searched again on 6 August 2026, with the bishop's name as the lead rather than the apparition's, and the result strengthens this rung instead of moving it. The claim is everywhere — devotional sites and both Wikipedias give 8 March 1931 and the formula \"recognized the veracity of the stigmata and the apparitions\" almost word for word, which is the signature of a single upstream text being copied rather than of independent attestation. Two sources that would carry the document if anyone did were checked directly: the Brazilian apostolate of the devotion, on its own dedicated page about Dom Barreto, presents him as the Institute's founding father and says nothing whatever about an approval of the apparitions; and the Missionários das Lágrimas history attributes to him testimony about the graces obtained through the Chaplet — the devotion's fruits — and no act on the apparitions. Neither omission proves the act never happened. Both mean that after three rounds of searching, the only Barreto acts anyone can date, cite or quote are acts on the devotion and its printed texts. Nothing here denies that the bishop believed the case: the rung below records that he said so in the press in 1928, gave the imprimatur for the chaplet and the medal, and wrote the preface to the 1933 volume himself. What is missing is the document, and the Livro dos Atos de Governo at the Cúria Metropolitana de Campinas is where it would be.",
         "sources": [
           "rde-santos-2019",
           "wikipedia-en-olt",
@@ -40,7 +40,8 @@
           "rbhr-santos-2025",
           "video-tonon-cdb-profecia",
           "apostolado-dom-barreto",
-          "missionarios-lagrimas-historia"
+          "missionarios-lagrimas-historia",
+          "rbhr-moura-2025"
         ]
       },
       {
@@ -68,15 +69,14 @@
       },
       {
         "label": "A ruling by the Holy See",
-        "when": "1929 onwards",
-        "status": "not-found",
-        "who": "Roman Curia; apostolic nunciature to Brazil",
-        "outcome": "Rome was not absent from the case. In May 1929 the apostolic nuncio to Brazil, Benedetto Aloisi Masella, spent a week in Campinas following the celebrations and the reported manifestations at the Institute, with the São Paulo press covering each step and describing him as pleased with what he saw. But a visit is not an act: no decree, rescript, response or report of the Holy See or of any Roman dicastery on the Campinas apparitions has been located, and no source consulted refers to one. Santos (2019) states flatly that the messages and the devotion have not been approved by the Holy See. Against that, the three devotional videos added to this dataset do assert Roman action: that Pius XI appointed an investigator, that a canonical process was opened in 1935 with the Benedictine Dom Lourenço Zeller as apostolic visitor, that Zeller reported favourably, and that a decree of the Holy Office then ordered the images withdrawn and public cult suspended. That is an assertion of a restrictive Roman act, not a favourable one, and it is undocumented in every particular.",
-        "noDocument": "This rung is \"no ruling found\", not \"the case never went to Rome\", and the distinction is the point. Recording it as \"did not reach\" would require positive evidence that the case was never referred, and there is none: the nuncio's 1929 visit shows Roman attention, while the claim that Barreto skipped the expected notification to the Holy See rests on a contemporary priest's criticism in the press and on Santos's reading of it, not on a document. Searched: every source in this dataset, the Archdiocese of Campinas website, Catholic media coverage of the 2023 commission, and open web searches for any Holy See or Doctrine of the Faith act on the Campinas case. The Acta Apostolicae Sedis of the 1930s and the nunciature's own files were not consulted, and either could still hold something. One qualification has been added since: three devotional videos now cited in this dataset DO refer to Roman acts — an appointment by Pius XI, a 1935 apostolic visitation and a decree of the Holy Office — without a date, a protocol number or a text for any of them, and no institutional or academic source consulted mentions any of the three. The person named is real and partly checks out: Dom Lourenço Zeller OSB (Riedlingen 1873 – Belém 1945) was a German-born Benedictine in Brazil, appointed titular bishop of Dorylæum by Pius XI on 7 January 1939 and buried at the monastery in Rio de Janeiro. His role in this case is what is unattested — and the videos misdate his episcopal appointment to 1945 and call him abbot of Rio, which he never was. These remain leads for the Vatican Apostolic Archive and the Campinas curia.",
+        "when": "decree of 23 January 1935; renewed 25 February 1937",
+        "status": "negative",
+        "who": "Supreme Sacred Congregation of the Holy Office, through the apostolic nunciature in Brazil",
+        "outcome": "The Holy Office judged two things: the reported revelations and the devotion. Its letter of 25 March 1935 says the cardinals examined the documents on the revelations and other phenomena attributed to Sister Amália Aguirre and Sister Benedetta Mello, found in them “nessun carattere di soprannaturalità” (no supernatural character), and decreed that “la nuova devozione delle lagrime della Madonna, come è proposta, è da riprovarsi” (the new devotion of the tears of Our Lady, as it is proposed, is to be reproved). The letter calls the bishop's position “very delicate, indeed shaken”, says the decision will be published if necessary, and announces an apostolic visitation of the Institute. Moura (2025), citing Capelato (2011), places the visitor, Dom Lourenço Zeller, in Campinas on 19–23 July 1936. On 25 February 1937 the Holy Office renewed the ruling, dated the first decree to 23 January 1935, and called in the Institute's constitutions, directory and prayer manual and the two sisters' writings for revision. A record from inside the congregation agrees: the 1935 register of its house in Santos, quoted by Lopes (2021), says the devotion was suppressed by the Holy Office, “Rome declaring that there was nothing supernatural in that devotion”.",
+        "noDocument": "What has not been seen: the letters are read here in Moura's transcription from the Vatican Apostolic Archive (nunciature in Brazil, busta 269, fasc. 1680, f. 44, and fasc. 1681, f. 31), not in the folios. The Acta Apostolicae Sedis was not checked, so whether the decree was ever published is not established. No later act revising it was found in the sources cited on this site, and the Roman archives were not searched. “As it is proposed” is the decree's own qualifier. The letter of 1935 names the intended visitor as “P. Abate Lorenzo Flever, di Treviri”, while Moura gives Zeller as the visitor who came. Raphael Tonon's videos report a visitor and a Holy Office decree, but put the visit before the decree and say that Zeller reported favourably; no source consulted supports a favourable report.",
         "sources": [
-          "rde-santos-2019",
-          "rbhr-santos-2025",
-          "catholic-hierarchy-masella",
+          "rbhr-moura-2025",
+          "unisantos-lopes-2021",
           "video-tonon-cdb-profecia",
           "video-tonon-lente-catolica"
         ]
@@ -104,28 +104,31 @@
     },
     {
       "label": "Church ruling on the apparitions",
-      "value": "No judgment by Church authority on the apparitions themselves could be located. What IS dated is narrower and concerns the devotion: an academic source (Santos 2019) records an imprimatur signed by Bishop Francisco de Campos Barreto on 8 March 1932 authorising the chaplet and the medal within the diocese, and names four approvals abroad in 1935, one of them carrying a protocol number. Devotional literature instead reports an episcopal recognition of the apparitions and an imprimatur on 8 March 1931, and a declaration of 20 February 1934; no copy or archival citation of either was found, and neither academic study of the case records them. The one located primary document — the archdiocesan decree of 16 June 2023 — makes no pronouncement on the apparitions. Santos states that the messages and the devotion have still not been approved by the Holy See.",
+      "value": "The Holy Office ruled against them. By a decree of 23 January 1935 it found no supernatural character in the revelations attributed to Sister Amália Aguirre and Sister Benedetta Mello, and decreed that the new devotion of the tears, “come è proposta” (as it is proposed), was to be reproved. It renewed the ruling on 25 February 1937. The text is known here from Moura's 2025 transcription of the nunciature's papers; no later act revising it was found in the sources cited here. The acts in favour of the devotion are of another kind: Santos (2019) records Bishop Barreto's imprimatur of 8 March 1932 for the chaplet and the medal, and four approvals abroad dated between March and July 1935. Devotional literature also reports an episcopal recognition of the apparitions on 8 March 1931 and a declaration of 20 February 1934; no copy or archival citation of either was found. The two archdiocesan documents of 16 June 2023 make no pronouncement on the apparitions.",
       "sources": [
+        "rbhr-moura-2025",
+        "unisantos-lopes-2021",
         "rde-santos-2019",
-        "rbhr-santos-2025",
         "decreto-comissao-2023",
+        "arqcampinas-prot107-2023",
         "wikipedia-en-olt",
         "cancaonova-nsl"
       ]
     },
     {
       "label": "Approval of the chaplet vs. approval of the apparitions",
-      "value": "These are distinct acts. An imprimatur or authorization to publish prayers permits a devotion; it is not a declaration that the apparitions were supernatural. Three such permissions are dated by academic sources and all three have a printed text or an object as their object: Barreto's imprimatur of 8 March 1932 for the Chaplet and the Medal of Tears, his imprimatur and preface for the 1933 volume “Licções de Jesus Victima”, and his 1934 preface to “Glórias e Poder de Nossa Senhora das Lágrimas”; to these the 1935 approvals by bishops in the United States, Germany and Hungary add permissions to print the prayers in other jurisdictions. This dataset records no located Church declaration of supernaturality for the Campinas apparitions.",
+      "value": "These are distinct acts. An imprimatur or authorization to publish prayers permits a devotion; it is not a declaration that the apparitions were supernatural. Three such permissions are dated by academic sources and all three have a printed text or an object as their object: Barreto's imprimatur of 8 March 1932 for the Chaplet and the Medal of Tears, his imprimatur and preface for the 1933 volume “Licções de Jesus Victima”, and his 1934 preface to “Glórias e Poder de Nossa Senhora das Lágrimas”; to these the 1935 approvals by bishops in the United States, Germany and Hungary add permissions to print the prayers in other jurisdictions. No Church declaration of supernaturality for the Campinas apparitions was located; the Holy Office's decree of 23 January 1935 found the opposite.",
       "sources": [
         "rde-santos-2019",
         "rbhr-santos-2025",
         "wikipedia-en-olt",
-        "cancaonova-nsl"
+        "cancaonova-nsl",
+        "rbhr-moura-2025"
       ]
     },
     {
       "label": "Status of the visionary's cause",
-      "value": "On 16 June 2023 Archbishop João Inácio Müller of Campinas decreed the creation of a Study Commission \"Ir. Amália de Jesus Flagelado\" to investigate her possible \"odor of sanctity\" with a view to the POSSIBLE opening of a beatification cause. As of that decree, no cause had been opened and no judgment on her sanctity or on the apparitions had been made.",
+      "value": "On 16 June 2023 Archbishop João Inácio Müller of Campinas decreed the creation of a Study Commission \"Ir. Amália de Jesus Flagelado\" to investigate her possible \"odor of sanctity\" with a view to the POSSIBLE opening of a beatification cause. The decree opens no cause and makes no judgment on her sanctity or on the apparitions.",
       "sources": [
         "decreto-comissao-2023",
         "acidigital-comissao-2023"
@@ -165,14 +168,15 @@
       "year": 1928,
       "date": "1928-05-03",
       "dateVerified": true,
-      "dateNote": "The congregation's official history dates the canonical founding 3 May 1928, with the habit taken 11 May 1928, growing out of an association active since 1917; the Unicamp memory-center article dates the initiative to 1927. The 2023 archdiocesan decree says Amália, with seven other religious, \"iniciou\" the Institute in 1928. The number of foundresses is also reported differently: the congregation's own history says the foundation took place “com apenas onze irmãs”, while the 2023 archdiocesan decree says Sister Amália began the Institute “em companhia de mais sete religiosas”, that is as one of eight. Tonon follows the count of eight and calls her the eighth to join.",
+      "dateNote": "The congregation's official history dates the canonical founding 3 May 1928, with the habit taken 11 May 1928, growing out of an association active since 1917; the Unicamp memory-center article dates the initiative to 1927. The 2023 archdiocesan decree says Amália, with seven other religious, \"iniciou\" the Institute in 1928. The number of foundresses is also reported differently: the congregation's own history says the foundation took place “com apenas onze irmãs”, while the 2023 archdiocesan decree says Sister Amália began the Institute “em companhia de mais sete religiosas”, that is as one of eight. Tonon follows the count of eight and calls her the eighth to join. Lopes (2021, p. 40), citing the congregation's 1998 history, accounts for the figures: eight choir sisters, Amália among them, and one lay sister were the first, and two more lay sisters entered in April 1928, which makes eleven.",
       "place": "Campinas, Brazil",
       "title": "Founding of the Instituto das Missionárias de Jesus Crucificado",
       "text": "Bishop Francisco de Campos Barreto of Campinas and Maria Villac (in religion Madre Maria do Calvário) found the Instituto das Missionárias de Jesus Crucificado, transforming an earlier association (1917) into a religious congregation; eleven sisters form the first group. Amália Aguirre is among the first members and takes the religious name Irmã Amália de Jesus Flagelado.",
       "sources": [
         "mjc-nossa-historia",
         "decreto-comissao-2023",
-        "coroa-lagrimas-fundacao"
+        "coroa-lagrimas-fundacao",
+        "unisantos-lopes-2021"
       ]
     },
     {
@@ -181,10 +185,11 @@
       "dateVerified": false,
       "dateNote": "Date given by the Centro de Memória da Unicamp account of the case; contemporary press reports exist in its archives but were not consulted directly here.",
       "place": "Campinas, Brazil",
-      "title": "Reported stigmata become public; press controversy",
-      "text": "Sister Amália's reported stigmata, said to have begun earlier in 1928, become publicly known and draw heavy press attention. The phenomena are immediately contested: physicians and rationalist commentators attribute them to psychological illness, and Dr. Sousa Ribeiro accuses Bishop Barreto of fabricating the case, while Dr. Arthur de Vasconcelos defends the events as genuine in his 1929 book \"Res Non Verba\". Media coverage diminishes after late 1928.",
+      "title": "The reported stigmata are shown to a select group at a Mass",
+      "text": "Sister Amália's reported stigmata are shown to a select group during a Mass in the Institute's chapel. The press was already covering the case that month. The phenomena are contested: physicians and rationalist commentators attribute them to psychological illness. Dr. Sousa Ribeiro, a physician and a Spiritist, later accuses Bishop Barreto in a book of fabricating the case, while Dr. Arthur de Vasconcelos defends the events as genuine in his 1929 book \"Res Non Verba\". Media coverage diminishes after late 1928.",
       "sources": [
-        "unicamp-cmu-amalia"
+        "unicamp-cmu-amalia",
+        "rbhr-santos-2025"
       ]
     },
     {
@@ -194,9 +199,10 @@
       "dateNote": "Date of the newspaper issue cited by Santos (2025): Diário Nacional, no. 422, São Paulo, 17 November 1928, p. 1; the interview it reports was given the previous day.",
       "place": "Campinas, Brazil",
       "title": "Bishop Barreto tells the press the case is genuine",
-      "text": "In an interview published by the São Paulo newspaper Diário Nacional, Bishop Francisco de Campos Barreto reaffirms his conviction that what is happening to Sister Amália is a true stigmatization — \"extraordinário, milagroso\" — and that she is not ill. Santos reads the statement as assertive and out of step with the canonical norms then in force, which required prudence and silence until the case had been verified by suitable persons appointed by the ecclesiastical authority. A view given to a newspaper is not a canonical judgment, and no such judgment has been located.",
+      "text": "In an interview published by the São Paulo newspaper Diário Nacional, Bishop Francisco de Campos Barreto reaffirms his conviction that what is happening to Sister Amália is a true stigmatization — \"extraordinário, milagroso\" — and that she is not ill. Santos reads the statement as assertive and out of step with the canonical norms then in force, which required prudence and silence until the case had been verified by suitable persons appointed by the ecclesiastical authority. A view given to a newspaper is not a canonical judgment, and no such judgment by the bishop has been located. The later ruling of the Holy Office, in 1935, went the other way.",
       "sources": [
-        "rbhr-santos-2025"
+        "rbhr-santos-2025",
+        "rbhr-moura-2025"
       ]
     },
     {
@@ -206,10 +212,11 @@
       "dateNote": "Santos dates the nuncio's week in Campinas to May 1929 and cites the Correio Paulistano of 15 May 1929 (no. 23.557, p. 12) reporting the visit; the exact days were not established here.",
       "place": "Campinas, Brazil",
       "title": "The apostolic nuncio visits Campinas",
-      "text": "The Holy See's apostolic nuncio to Brazil — named by Santos as \"D. Aloisi Mansella\", that is Archbishop Benedetto Aloisi Masella, nuncio in Brazil from 1927 to 1946 — spends a week in Campinas following the celebrations and the reported manifestations at the house of the Missionárias de Jesus Crucificado. The São Paulo press covers each step and reports him as pleased with what he sees. No act, judgment or report of the Holy See arising from the visit has been located: the visit establishes Roman attention, not a Roman ruling.",
+      "text": "The Holy See's apostolic nuncio to Brazil — named by Santos as \"D. Aloisi Mansella\", that is Archbishop Benedetto Aloisi Masella, nuncio in Brazil from 1927 to 1946 — spends a week in Campinas following the celebrations and the reported manifestations at the house of the Missionárias de Jesus Crucificado. The São Paulo press covers each step and reports him as pleased with what he sees. Santos writes that the Holy See sent him. No act or report arising from the visit has been located; the Holy Office's ruling came in 1935.",
       "sources": [
         "rbhr-santos-2025",
-        "catholic-hierarchy-masella"
+        "catholic-hierarchy-masella",
+        "rbhr-moura-2025"
       ]
     },
     {
@@ -229,27 +236,29 @@
       "year": 1930,
       "date": "1930-03-08",
       "dateVerified": false,
-      "dateNote": "Date attested consistently in devotional literature and Catholic media; no contemporary or diocesan document attesting it was located. The Unicamp academic account gives only \"from 1930\".",
+      "dateNote": "Date given by devotional literature and Catholic media, and by Santos (2019, p. 1404), who cites no document for it. No contemporary or diocesan document attesting it was located. The Unicamp academic account gives only \"from 1930\".",
       "place": "Campinas, Brazil",
       "title": "Reported apparition of Mary as \"Nossa Senhora das Lágrimas\"",
       "text": "Sister Amália reports that the Virgin Mary appeared to her in the convent chapel, presented herself as Our Lady of Tears, and taught her the Chaplet (Coroa/Terço) of Tears, saying — as the devotional accounts transmit it — \"this is the rosary of My tears, promised by My Son to our dear Institute\". This report is the origin of the Chaplet of Tears devotion.",
       "sources": [
         "cancaonova-nsl",
         "acidigital-comissao-2023",
-        "wikipedia-pt-nsl"
+        "wikipedia-pt-nsl",
+        "rde-santos-2019"
       ]
     },
     {
       "year": 1930,
       "date": "1930-04-08",
       "dateVerified": false,
-      "dateNote": "Date given by devotional literature (Canção Nova; Wikipedia follows it); no contemporary document located.",
+      "dateNote": "Date given by devotional literature (Canção Nova; Wikipedia follows it) and by Santos (2019, p. 1405), who cites no document for it; no contemporary document located.",
       "place": "Campinas, Brazil",
       "title": "Reported second Marian apparition; the medal of the Tears",
       "text": "Sister Amália reports a further apparition in which Mary asks for a medal bearing her image and the invocation \"Ó Virgem Dolorosíssima, as Vossas Lágrimas derrubaram o império infernal\" (O most sorrowful Virgin, your tears have overthrown the infernal empire).",
       "sources": [
         "cancaonova-nsl",
-        "wikipedia-pt-nsl"
+        "wikipedia-pt-nsl",
+        "rde-santos-2019"
       ]
     },
     {
@@ -300,7 +309,7 @@
       "dateNote": "Date given by English Wikipedia, following devotional literature; the declaration itself was not located.",
       "place": "Campinas, Brazil",
       "title": "Reported episcopal declaration on the devotion",
-      "text": "Devotional literature states that Bishop Barreto published an episcopal declaration reinforcing the importance of the devotion to Our Lady of Tears. Devotional accounts also report later imprimaturs for the chaplet prayers by bishops outside Brazil (United States, Germany, Hungary, from 1935); none of those documents were located either, and they are recorded here only as claims of that literature. Neither of the two academic studies of the case records a declaration of 20 February 1934; Santos (2019) places in 1934 a different act, Barreto's preface to “Glórias e Poder de Nossa Senhora das Lágrimas”, and dates the imprimaturs abroad precisely to 1935. Raphael Tonon, in the longest of the three videos, gives 20 February as the day of Barreto's approval but places it in 1932, not 1934.",
+      "text": "Devotional literature states that Bishop Barreto published an episcopal declaration reinforcing the importance of the devotion to Our Lady of Tears. Devotional accounts also report later imprimaturs for the chaplet prayers by bishops outside Brazil (United States, Germany, Hungary, from 1935); none of those documents were located either, and they are recorded here only as claims of that literature. Neither of Santos's two studies of the case records a declaration of 20 February 1934; Santos (2019) places in 1934 a different act, Barreto's preface to “Glórias e Poder de Nossa Senhora das Lágrimas”, and dates the imprimaturs abroad precisely to 1935. Raphael Tonon, in the longest of the three videos, gives 20 February as the day of Barreto's approval but places it in 1932, not 1934.",
       "sources": [
         "wikipedia-en-olt",
         "cancaonova-nsl",
@@ -366,8 +375,10 @@
       "dateVerified": true,
       "place": "Campinas, Brazil",
       "title": "The Diocese of Campinas is erected",
-      "text": "Pope Pius X erects the Diocese of Campinas, which is installed on 1 November 1908 under its first bishop, Dom João Batista Corrêa Nery. The see is twenty years old, and on its second bishop, when the reports at the Institute begin; it is raised to a metropolitan archdiocese only in 1958. This is context for the later record rather than part of it: a young diocese with a short institutional memory and no established practice for handling a reported private revelation.",
+      "text": "Pope Pius X erects the Diocese of Campinas, whose first bishop is Dom João Batista Corrêa Nery (1908–1920). The see is twenty years old, and on its second bishop, when the reports at the Institute begin; it is raised to a metropolitan archdiocese only in 1958. This is context for the later record rather than part of it: a young diocese with a short institutional memory and no established practice for handling a reported private revelation.",
       "sources": [
+        "rbhr-moura-2025",
+        "catholic-hierarchy-campinas",
         "arqcampinas-bispos"
       ]
     },
@@ -400,14 +411,15 @@
       "year": 1927,
       "date": "1927-09-29",
       "dateVerified": true,
-      "dateNote": "Resolves an apparent conflict already flagged in the dataset: Unicamp dates the initiative to 1927, the congregation and the 2023 decree date the foundation to 1928. Both are right about different acts. Raphael Tonon, in two of the three 2020s videos, instead places the founding itself at a Christmas Mass in the episcopal palace chapel — 25 December 1927 in one video and 25 December 1928 in another, a contradiction internal to the same speaker; no source consulted supports either date.",
+      "dateNote": "Resolves an apparent conflict already flagged in the dataset: Unicamp dates the initiative to 1927, the congregation and the 2023 decree date the foundation to 1928. Both are right about different acts. Raphael Tonon, in two of the three 2020s videos, instead places the founding itself at a Christmas Mass in the episcopal palace chapel — 25 December 1927 in one video and 25 December 1928 in another, a contradiction internal to the same speaker; no source consulted supports either as the date of the founding. Lopes (2021, pp. 39–40), citing the congregation's 1998 history, does record a ceremony on 25 December, after the assent of September 1927: the bishop blessed the first four future sisters in the palace chapel and wrote to Rome the same day for permission to found the congregation. That is a first blessing; the foundation followed on 3 May 1928.",
       "place": "Campinas, Brazil",
       "title": "Maria Villac accepts the bishop's proposal to found a congregation",
       "text": "According to the congregation's own history, Bishop Barreto proposed on 6 September 1927 that Maria Villac's association be transformed into a religious congregation, and she gave her assent on 29 September 1927. This is the 1927 initiative that the Centro de Memória da Unicamp account dates the founding to; the formal foundation followed on 3 May 1928.",
       "sources": [
         "mjc-sim-villac",
         "mjc-nossa-historia",
-        "unicamp-cmu-amalia"
+        "unicamp-cmu-amalia",
+        "unisantos-lopes-2021"
       ]
     },
     {
@@ -476,12 +488,14 @@
       "year": 1941,
       "date": "1941-12-31",
       "dateVerified": false,
-      "dateNote": "Santos places these developments after Barreto's death of 22 August 1941 without giving them dates; the event is filed at the end of 1941 so that it follows his death, and the date is flagged unverified for that reason. Raphael Tonon gives a different and much stronger account of the same withdrawal: that a canonical process was opened in 1935, that the Holy See appointed the Benedictine Dom Lourenço Zeller apostolic visitor, that Zeller reported favourably to the Holy Office, and that a Holy Office decree then ordered the images withdrawn and public cult suspended while private recitation of the chaplet remained free. No text, date or protocol number was produced for that decree, no source consulted outside the three videos refers to it, and Zeller's own biography contradicts part of the account (see the disambiguation note). The two explanations are recorded side by side and neither is adopted.",
+      "dateNote": "Santos places these developments after Barreto's death of 22 August 1941 without giving them dates; the event is filed at the end of 1941 so that it follows his death, and the date is flagged unverified for that reason. Other sources put part of the withdrawal earlier: the congregation's 1998 history, quoted by Lopes (2021), says the sisters in Santos took the image out of their chapel as soon as the Holy Office's order arrived, and Moura (2025) writes that the use of images was forbidden in the Institute's houses.",
       "place": "Campinas, Brazil",
-      "title": "After Barreto's death the devotion is withdrawn from public view",
-      "text": "Santos (2019) records that following the death of Bishop Barreto in 1941 the devotion to Our Lady of Tears was moved backstage in Campinas: the chapel where the apparition was reported was closed to public access and reserved to the sisters, the devotional image of the Virgin of Tears was taken down from the cathedral altar and moved to the convent chapel, and the book “Glórias e Poder de Nossa Senhora das Lágrimas” disappeared from the holdings of Catholic libraries. He attributes the silence to the death of the case's chief promoter and to a return of prudence, and names no act of any authority ordering it.",
+      "title": "Santos places the withdrawal of the devotion after Barreto's death",
+      "text": "Santos (2019) records that following the death of Bishop Barreto in 1941 the devotion to Our Lady of Tears was moved backstage in Campinas: the chapel where the apparition was reported was closed to public access and reserved to the sisters, the devotional image of the Virgin of Tears was taken down from the cathedral altar and moved to the convent chapel, and the book “Glórias e Poder de Nossa Senhora das Lágrimas” disappeared from the holdings of Catholic libraries. He attributes the silence to the death of the case's chief promoter and to a return of prudence, and names no act of any authority ordering it. An order did exist, and it was earlier: the Holy Office reproved the devotion in 1935 and renewed the ruling in 1937.",
       "sources": [
-        "rde-santos-2019"
+        "rde-santos-2019",
+        "rbhr-moura-2025",
+        "unisantos-lopes-2021"
       ]
     },
     {
@@ -512,24 +526,42 @@
       "year": 1984,
       "date": "1984-03-01",
       "dateVerified": false,
-      "dateNote": "Fills an open question in context.md. Congregational and devotional material consulted on 5 August 2026 gives 1 March 1984; Raphael Tonon states in one of the videos that she died in 1978, the year after Sister Amália, and elsewhere in the same lecture says “78” again. The 1984 date is followed here because it comes from the congregation's own side, and the date is left flagged because no register or obituary was seen.",
+      "dateNote": "The event is placed at 1984 because that date was taken from the congregation's own site. The page could not be opened again on 26 December 2026 (its security certificate had expired), and no register or obituary was seen, so the date stays flagged.",
       "place": "Brazil",
       "title": "Death of Madre Maria Villac",
-      "text": "Maria Villac, in religion Madre Maria do Calvário, foundress and lifelong superior general of the Instituto das Missionárias de Jesus Crucificado, dies on 1 March 1984, aged 90. She outlived Sister Amália by nearly seven years.",
+      "text": "Maria Villac, in religion Madre Maria do Calvário, foundress and lifelong superior general of the Instituto das Missionárias de Jesus Crucificado, dies. The year is disputed: the congregation's published history, as consulted on 5 August 2026, gives 1 March 1984, while Moura (2025) gives 1978.",
       "sources": [
         "mjc-nossa-historia",
-        "coroa-lagrimas-fundacao"
+        "rbhr-moura-2025"
+      ],
+      "dateClaims": [
+        {
+          "year": 1978,
+          "by": "Moura (2025) and Raphael Tonon",
+          "sources": [
+            "rbhr-moura-2025",
+            "video-tonon-cdb-profecia"
+          ]
+        },
+        {
+          "year": 1984,
+          "by": "The congregation's published history, as consulted on 5 August 2026",
+          "sources": [
+            "mjc-nossa-historia"
+          ]
+        }
       ]
     },
     {
       "year": 2023,
-      "date": "2023-06-19",
-      "dateVerified": false,
-      "dateNote": "Date as given by Tonon. The archdiocesan article carrying the announcement returned HTTP 404 on 5 August 2026 after a site migration, the archdiocesan site's own search returned nothing for “Virgo Lacrimarum”, and Wayback was rate-limited; the note's own date, protocol number and text therefore remain unread. The chancery's published Comunicados Oficiais for June 2023 (Prot. 013, 15 June 2023) list Prot. 099–104 and do not include it. Checked again on 1 September 2026 through the site's own search API, with “Müller” and “comissão” as positive controls: the site returns nothing whatever for Sister Amália, and the Internet Archive has no capture of the article or of any page on that domain naming her. The announcement is, for now, unrecoverable; what survives of that day is the decree PDF, which is still served.",
+      "date": "2023-06-16",
+      "dateVerified": true,
+      "dateNote": "Date printed on the note itself. Raphael Tonon describes it in one of the videos as a decree of 19 June 2023 approving the title.",
       "place": "Campinas, Brazil",
-      "title": "The archdiocese publishes a note on the devotion to the title “Virgo Lacrimarum”",
-      "text": "Alongside the decree creating the study commission, the Archdiocese of Campinas announced that Archbishop João Inácio Müller had also published a note concerning the devotion to the Marian title “Virgo Lacrimarum”. The archdiocese's own headline is the evidence that such a note exists; its text was not read. Raphael Tonon, a cooperator of the commission created by the same decree, describes it in one of the videos as the archbishop approving the title by a decree of 19 June 2023, and stresses that in his reading the title stands on scripture, tradition and the magisterium independently of the apparitions. Whether the note is an approval, a clarification or a caution is NOT established here, and no separate decree numbered in the chancery's series was located for it.",
+      "title": "The archbishop publishes a note on the title “Virgo Lacrimarum” (Prot. 107/2023)",
+      "text": "On the day of the commission decree, Archbishop João Inácio Müller signs a one-page note to the archdiocese. It observes a growing devotion to Our Lady of Tears and calls “Virgo Lacrimarum” an invocation “oficialmente reconhecida pela Igreja, desde o século XIII” (officially recognised by the Church since the 13th century). It says the study commission is at present the archdiocese's only official initiative on the possible odor of sanctity of a sister it does not name, and that statements outside the commission's official communications “não devem ser reconhecidas como verossímeis” (are not to be taken as credible). It does not mention the reported apparitions, the chaplet or the Holy Office ruling of 1935.",
       "sources": [
+        "arqcampinas-prot107-2023",
         "arqcampinas-nota-2023",
         "video-tonon-anima-60"
       ]
@@ -547,6 +579,31 @@
         "seda-irma-amalia",
         "decreto-comissao-2023",
         "video-tonon-anima-60"
+      ]
+    },
+    {
+      "year": 1935,
+      "date": "1935-01-23",
+      "dateVerified": true,
+      "dateNote": "The date of the decree is given in the Holy Office's letter of 25 February 1937 (“feria IV, 23 gennaio 1935”); its content is given in the letter of 25 March 1935. Both are read in Moura's transcription (2025), not in the archive folios.",
+      "place": "Rome, Italy",
+      "title": "The Holy Office finds no supernatural character and reproves the devotion",
+      "text": "The Holy Office examines the documents on the revelations and other phenomena attributed to Sister Amália Aguirre and Sister Benedetta Mello. It finds in them “nessun carattere di soprannaturalità” (no supernatural character) and decrees that the new devotion of the tears of Our Lady, “come è proposta, è da riprovarsi” (as it is proposed, is to be reproved). Its letter of 25 March 1935 asks the nuncio to inform the bishop of Campinas. In the congregation's house in Santos the devotion stopped: its 1998 history, quoted by Lopes (2021), says the sisters took the image out of the chapel and the title off the nameplate.",
+      "sources": [
+        "rbhr-moura-2025",
+        "unisantos-lopes-2021"
+      ]
+    },
+    {
+      "year": 1937,
+      "date": "1937-02-25",
+      "dateVerified": true,
+      "dateNote": "Date of the letter, as given by Moura (2025), who transcribes it from the Vatican Apostolic Archive.",
+      "place": "Rome, Italy",
+      "title": "The Holy Office renews the ruling and calls in the writings",
+      "text": "After re-examining the documents, the Holy Office renews its measures: the devotion of the tears of Our Lady, in conformity with the decree of 23 January 1935, is to be reproved “come è proposta” (as it is proposed). It orders the Institute's constitutions, directory and prayer manual sent to it for revision, with sixteen volumes by Sister Amália, six by Sister Benedetta Mello and all their other writings.",
+      "sources": [
+        "rbhr-moura-2025"
       ]
     }
   ],
@@ -575,14 +632,14 @@
     },
     {
       "name": "Maria Villac (Madre Maria do Calvário)",
-      "role": "Foundress and lifelong superior general of the Instituto das Missionárias de Jesus Crucificado; led the association from which the congregation grew, accepted Bishop Barreto's proposal to turn it into a congregation on 29 September 1927, and was among the founders of the Conferência dos Religiosos do Brasil in 1954. Born in Campinas on 26 February 1894; congregational and devotional material gives her death as 1 March 1984, a date one devotional commentator contradicts with 1978.",
-      "dates": "1894–1984 (death date not verified)",
+      "role": "Foundress and lifelong superior general of the Instituto das Missionárias de Jesus Crucificado; led the association from which the congregation grew, accepted Bishop Barreto's proposal to turn it into a congregation on 29 September 1927, and was among the founders of the Conferência dos Religiosos do Brasil in 1954. Born in Campinas on 26 February 1894; the congregation's published history gives her death as 1 March 1984; Moura (2025) and Raphael Tonon give 1978.",
+      "dates": "1894–1978 / 1984 (?)",
       "country": "Brazil",
       "sources": [
         "mjc-nossa-historia",
         "mjc-sim-villac",
-        "coroa-lagrimas-fundacao",
-        "video-tonon-cdb-profecia"
+        "video-tonon-cdb-profecia",
+        "rbhr-moura-2025"
       ]
     },
     {
@@ -609,10 +666,11 @@
     {
       "name": "Archdiocese of Campinas",
       "place": "Campinas, Brazil",
-      "relation": "The Church authority territorially competent for the case. Its bishop Francisco de Campos Barreto founded the Institute and, per devotional literature, authorized the devotion's publications (1931, document not located); its archbishop João Inácio Müller created the 2023 study commission on Sister Amália. No ruling by it on the apparitions themselves was located.",
+      "relation": "The Church authority territorially competent for the case. Its bishop Francisco de Campos Barreto founded the Institute and, per devotional literature, authorized the devotion's publications (1931, document not located); its archbishop João Inácio Müller created the 2023 study commission on Sister Amália. No ruling by it on the apparitions themselves was located; the ruling of 1935 came from the Holy Office.",
       "sources": [
         "decreto-comissao-2023",
-        "catholic-hierarchy-barreto"
+        "catholic-hierarchy-barreto",
+        "rbhr-moura-2025"
       ]
     }
   ],
@@ -621,7 +679,7 @@
     "items": [
       {
         "title": "Approved for pilgrimage is not the same as approved as an apparition — and that is the Church's rule, not this page's",
-        "text": "A shrine, a crowned image, a feast, indulgences, a papal visit: it is reasonable to read all that as the Church saying the apparition happened. It is not what the Church says it is doing, and since 2024 it says so in writing. The Dicastery for the Doctrine of the Faith's \"Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena\" (17 May 2024) sets out six possible conclusions, and art. 23 makes the position explicit: \"as a rule, neither the Diocesan Bishop, nor the Episcopal Conferences, nor the Dicastery will declare that these phenomena are of supernatural origin\", though the Pope may authorise a special procedure. The ordinary favourable outcome is now \"Nihil obstat\", which art. 17 defines as acknowledging \"many signs of the action of the Holy Spirit\" in a spiritual experience \"without expressing any certainty about the supernatural authenticity of the phenomenon itself\". The document's own presentation adds that most shrines \"have never had an official declaration of the supernatural nature of the events\".\n\nThe reason is what a private revelation is. Public revelation closed with the apostles, so no apparition adds an article of faith, and even an approved one obliges no one to believe — the Congregation for the Doctrine of the Faith said exactly that when it published the third part of the Fátima secret in 2000. What a bishop is actually asked is a pastoral question: is this devotion safe, is it free of doctrinal error, is it bearing good fruit? That can be answered yes without answering the historical question, and usually is. The same acts are granted to devotions with no apparition behind them at all — Our Lady of the Rosary and Our Lady of Mount Carmel have feasts, crowned images and basilicas, and there is no reported apparition to approve.\n\nSo this page is not withholding approval; it is saying who gave which one, about what. Where a bishop did rule on an apparition, the ladder says so in his own words and marks the rung favourable — Lourdes 1862 and La Salette 1851 are quoted verbatim, Fátima 1930 is cited to its pastoral letter. What the ladder refuses to do is upgrade a crown into a verdict. If it did, a case a bishop examined and endorsed would look identical to a case nobody ever ruled on, because both have pilgrims; and the reverse error would follow just as easily, reading a Roman act against one seer's later writings as Rome condemning the apparition. Keeping the objects apart is the only way the chart carries information at all. Where the sources themselves say the Church's recognition is \"implicit\", the page records that word too, and does not promote it.",
+        "text": "A shrine, a crowned image, a feast, indulgences, a papal visit: it is reasonable to read all that as the Church saying the apparition happened. It is not what the Church says it is doing, and since 2024 it says so in writing. The Dicastery for the Doctrine of the Faith's \"Norms for Proceeding in the Discernment of Alleged Supernatural Phenomena\" (17 May 2024) sets out six possible conclusions, and no. 23 of Part I makes the position explicit: \"as a rule, neither the Diocesan Bishop, nor the Episcopal Conferences, nor the Dicastery will declare that these phenomena are of supernatural origin\", though the Pope may authorise a special procedure. The ordinary favourable outcome is now \"Nihil obstat\", which no. 17 defines as acknowledging \"many signs of the action of the Holy Spirit\" in a spiritual experience \"without expressing any certainty about the supernatural authenticity of the phenomenon itself\". The document's own presentation adds that most shrines \"have never had an official declaration of the supernatural nature of the events\".\n\nThe reason is what a private revelation is. Public revelation closed with the apostles, so no apparition adds an article of faith, and even an approved one obliges no one to believe — the Congregation for the Doctrine of the Faith said exactly that when it published the third part of the Fátima secret in 2000. What a bishop is actually asked is a pastoral question: is this devotion safe, is it free of doctrinal error, is it bearing good fruit? That can be answered yes without answering the historical question, and usually is. The same acts are granted to devotions with no apparition behind them at all — Our Lady of the Rosary and Our Lady of Mount Carmel have feasts, crowned images and basilicas, and there is no reported apparition to approve.\n\nSo this page is not withholding approval; it is saying who gave which one, about what. Where a bishop did rule on an apparition, the ladder on that apparition's page gives the ruling in the bishop's own words. What the ladder refuses to do is upgrade a crown into a verdict. If it did, a case a bishop examined and endorsed would look identical to a case nobody ever ruled on, because both have pilgrims; and the reverse error would follow just as easily, reading a Roman act against one seer's later writings as Rome condemning the apparition. Keeping the objects apart is the only way the chart carries information at all. Where the sources themselves say the Church's recognition is \"implicit\", the page records that word too, and does not promote it.",
         "sources": [
           "ddf-norms-2024"
         ]
@@ -636,10 +694,11 @@
       },
       {
         "title": "Imprimatur on the prayers ≠ approval of the apparitions",
-        "text": "The approval devotional literature reports for 1931 is an authorization to publish Sister Amália's writings and the chaplet prayers. An imprimatur is a permission to print, not a declaration that an apparition was supernatural. No declaration of supernaturality for the Campinas apparitions was located in any source consulted.",
+        "text": "The approval devotional literature reports for 1931 is an authorization to publish Sister Amália's writings and the chaplet prayers. An imprimatur is a permission to print, not a declaration that an apparition was supernatural. No declaration of supernaturality for the Campinas apparitions was located in any source consulted, and the Holy Office's decree of 23 January 1935 found no supernatural character in them.",
         "sources": [
           "wikipedia-en-olt",
-          "cancaonova-nsl"
+          "cancaonova-nsl",
+          "rbhr-moura-2025"
         ]
       },
       {
@@ -669,10 +728,12 @@
         ]
       },
       {
-        "title": "Why the devotion went quiet: two incompatible explanations",
-        "text": "Everyone agrees that after the 1930s the devotion was withdrawn from public view in Campinas — the image off the cathedral altar, the chapel closed, the books out of the libraries. The explanations do not agree. The academic account (Santos 2019) attaches the silence to the death in 1941 of Bishop Barreto, the case's chief promoter, and to a return of prudence, and names no order from anyone. The devotional account attaches it to an act of authority six years earlier: a canonical process opened in 1935, an apostolic visitor sent by the Holy See, and a decree of the Holy Office restricting public cult while leaving private recitation free. The second version would mean Rome ruled on the case; no text, date or protocol number has ever been produced for it, and no institutional or academic source refers to it. This dataset records both and adopts neither, and the approval ladder continues to report the Holy See rung as “no ruling found” rather than as a ruling.",
+        "title": "Why the devotion went quiet: the order came first",
+        "text": "Santos (2019) attaches the silence to the death in 1941 of Bishop Barreto, the case's chief promoter, and to a return of prudence, and names no order from anyone. That remains his explanation, but an order existed. The Holy Office reproved the devotion by a decree of 23 January 1935 and renewed the ruling on 25 February 1937 (Moura 2025). The congregation's 1998 history, quoted by Lopes (2021), says the sisters “were to cease the devotion immediately”. Raphael Tonon's videos had spoken of an apostolic visitor and a Holy Office decree without producing a text, and on both points the documents bear him out. They do not bear out his order of events: Moura places the visitor's stay in July 1936, after the decree. No source consulted supports his statement that the visitor reported favourably.",
         "sources": [
           "rde-santos-2019",
+          "rbhr-moura-2025",
+          "unisantos-lopes-2021",
           "video-tonon-cdb-profecia",
           "video-tonon-lente-catolica"
         ]
@@ -685,16 +746,43 @@
       "title": "The Chaplet of Tears — the text",
       "navLabel": "The chaplet text",
       "subtitle": "The prayers of the Coroa das Lágrimas as its publishers print them, laid out to be prayed straight through, with a working translation beside each",
-      "description": "The text of the Chaplet of Tears (Coroa/Terço das Lágrimas) in Portuguese with a working translation: the arrangement of the beads, the prayer said on each of them, and where each part comes from.",
+      "description": "The text of the Chaplet of Tears (Coroa/Terço das Lágrimas) in Portuguese with a working translation: the arrangement of the beads, the prayer said on each of them, where each part comes from, and the 1935 Holy Office ruling against the devotion.",
       "originalLang": "pt",
-      "intro": "Most of the Church acts this chronology has been able to date have a printed text as their object. Bishop Barreto's imprimatur of 8 March 1932, and the four approvals granted abroad in 1935, permit the printing of this chaplet's prayers and of a medal — and judge nothing about what was reported at Campinas. This page shows the text those acts were about.",
-      "note": "Reproducing a prayer is not endorsing the claim behind it. No judgment by Church authority on the Campinas apparitions has been located (the chronology page sets out, act by act, what was and was not judged), and nothing here says that these words were dictated to anyone. What the Portuguese below attests is narrower and checkable: it is the wording the devotion's own publishers print today. No copy of the 1932–1935 printings — the ones whose approval the chronology dates — was located, so where today's wording departs from theirs cannot be said. The meditations interleaved with the beads are a separate matter, and are marked wherever they appear: they are an original composition by this project's editor, not part of the chaplet as anyone transmits it.",
+      "intro": "In 1935 the Holy Office ruled that this devotion, as it was then proposed, was to be reproved, and found nothing supernatural in the reported revelations behind it. The ruling is set out first, before the prayers. The text is shown here because Church acts were about it: Bishop Barreto's imprimatur of 8 March 1932 and four approvals abroad in 1935 permitted its printing, and the Roman ruling reproved the devotion it belongs to.",
+      "note": "In 1935 the Holy Office reproved this devotion, as it was then proposed; the ruling is set out just below, before the prayers. Reproducing a prayer is not endorsing the claim behind it. The chronology page sets out, act by act, what the Church did and did not judge, and nothing here says that these words were dictated to anyone. What the Portuguese below attests is narrower and checkable: it is the wording the devotion's own publishers print today. No copy of the 1932–1935 printings — the ones whose approval the chronology dates — was located, so where today's wording departs from theirs cannot be said. The meditations interleaved with the beads are a separate matter, and are marked wherever they appear: they are an original composition by this project's editor, not part of the chaplet as anyone transmits it.",
       "sources": [
+        "rbhr-moura-2025",
         "coroa-lagrimas-rezar",
         "cancaonova-nsl",
         "wikipedia-pt-coroa"
       ],
       "sections": [
+        {
+          "id": "ruling-1935",
+          "heading": "In 1935 the Holy Office ruled against this devotion",
+          "navLabel": "1935 ruling",
+          "sources": [
+            "rbhr-moura-2025",
+            "unisantos-lopes-2021"
+          ],
+          "blocks": [
+            {
+              "kind": "note",
+              "label": "What it decided",
+              "text": "By a decree of 23 January 1935 the Holy Office found “nessun carattere di soprannaturalità” (no supernatural character) in the revelations attributed to Sister Amália Aguirre and Sister Benedetta Mello, and decreed that “la nuova devozione delle lagrime della Madonna, come è proposta, è da riprovarsi”: the new devotion of the tears of Our Lady, as it is proposed, is to be reproved. It renewed the ruling on 25 February 1937."
+            },
+            {
+              "kind": "note",
+              "label": "What followed",
+              "text": "The congregation's 1998 history, quoted by Lopes (2021), says its sisters were ordered to cease the devotion immediately, and that those in Santos took the image out of their chapel."
+            },
+            {
+              "kind": "note",
+              "label": "What is not known here",
+              "text": "The letters are read in Moura's 2025 transcription from the Vatican Apostolic Archive, not in the originals. No later act revising the ruling was found in the sources cited on this site, and the Roman archives were not searched. “As it is proposed” is the decree's own wording."
+            }
+          ]
+        },
         {
           "id": "beads",
           "heading": "How the chaplet is arranged",
@@ -1062,15 +1150,42 @@
       "title": "Nine days with the Chaplet of Tears",
       "navLabel": "Nine-day arrangement",
       "subtitle": "The chaplet prayed over nine days, one sorrow of Mary at a time — an arrangement composed for this site, not a traditional or approved devotion",
-      "description": "A nine-day arrangement of the Chaplet of Tears pairing the seven sorrows of Mary with the seven groups of beads, with the borrowed parts cited and this site's own additions named as such.",
+      "description": "A nine-day arrangement of the Chaplet of Tears pairing the seven sorrows of Mary with the seven groups of beads, with the 1935 Holy Office ruling against the devotion set out first, the borrowed parts cited and this site's own additions named as such.",
       "originalLang": "pt",
-      "intro": "Devotional sources report graces received by people who prayed this chaplet on nine consecutive days, and a printed novena of the devotion already exists. Neither of those is what follows. This page sets out one way of praying the chaplet across nine days, written here, with the borrowed parts cited and the invented parts admitted.",
-      "note": "Three things are worth separating before the first day. What devotional literature attests is a practice: the chaplet prayed nine days running, by people who also received the sacraments and did works of charity, and graces reported of them. What already exists in print is a different text — a novena and litany published by Vozes in 2023, which this page neither reproduces nor replaces. What is this site's own is everything else here: the nine-day plan, the pairing of the seven sorrows with the seven groups, and the meditations. It has no ecclesiastical approval, asks for none and prescribes nothing; no judgment by Church authority on the Campinas apparitions has been located.",
+      "intro": "In 1935 the Holy Office ruled that this devotion, as it was then proposed, was to be reproved, and found nothing supernatural in the reported revelations behind it. The ruling is set out first, before the nine days. Devotional sources report graces received by people who prayed this chaplet on nine consecutive days, and a printed novena of the devotion already exists. Neither of those is what follows. This page sets out one way of praying the chaplet across nine days, written here, with the borrowed parts cited and the invented parts admitted.",
+      "note": "In 1935 the Holy Office reproved this devotion, as it was then proposed; the ruling is set out just below, before the prayers. Three things are worth separating before the first day. What devotional literature attests is a practice: the chaplet prayed nine days running, by people who also received the sacraments and did works of charity, and graces reported of them. What already exists in print is a different text — a novena and litany published by Vozes in 2023, which this page neither reproduces nor replaces. What is this site's own is everything else here: the nine-day plan, the pairing of the seven sorrows with the seven groups, and the meditations. It has no ecclesiastical approval, asks for none and prescribes nothing.",
       "sources": [
+        "rbhr-moura-2025",
         "totusmariae-novena-coroa",
         "pimentel-novena-ladainha"
       ],
       "sections": [
+        {
+          "id": "ruling-1935",
+          "heading": "In 1935 the Holy Office ruled against this devotion",
+          "navLabel": "1935 ruling",
+          "sources": [
+            "rbhr-moura-2025",
+            "unisantos-lopes-2021"
+          ],
+          "blocks": [
+            {
+              "kind": "note",
+              "label": "What it decided",
+              "text": "By a decree of 23 January 1935 the Holy Office found “nessun carattere di soprannaturalità” (no supernatural character) in the revelations attributed to Sister Amália Aguirre and Sister Benedetta Mello, and decreed that “la nuova devozione delle lagrime della Madonna, come è proposta, è da riprovarsi”: the new devotion of the tears of Our Lady, as it is proposed, is to be reproved. It renewed the ruling on 25 February 1937."
+            },
+            {
+              "kind": "note",
+              "label": "What followed",
+              "text": "The congregation's 1998 history, quoted by Lopes (2021), says its sisters were ordered to cease the devotion immediately, and that those in Santos took the image out of their chapel."
+            },
+            {
+              "kind": "note",
+              "label": "What is not known here",
+              "text": "The letters are read in Moura's 2025 transcription from the Vatican Apostolic Archive, not in the originals. No later act revising the ruling was found in the sources cited on this site, and the Roman archives were not searched. “As it is proposed” is the decree's own wording."
+            }
+          ]
+        },
         {
           "id": "how",
           "heading": "How these nine days are arranged",
@@ -1254,13 +1369,14 @@
           "sources": [
             "pimentel-novena-ladainha",
             "rde-santos-2019",
-            "decreto-comissao-2023"
+            "decreto-comissao-2023",
+            "rbhr-moura-2025"
           ],
           "blocks": [
             {
               "kind": "note",
               "label": "Not an approved devotion",
-              "text": "The acts this project has been able to date concern the printing of the chaplet and the medal — an imprimatur of 8 March 1932 and four approvals abroad in 1935, none of them a judgment on the apparitions. The one primary Church document located, the archdiocesan decree of 16 June 2023, creates a study commission on the visionary's possible odour of sanctity and pronounces on nothing else. An arrangement composed here in 2026 carries none of that and claims none of it."
+              "text": "The Holy Office reproved the devotion, as it was then proposed, in 1935 and again in 1937. The favourable acts this project has been able to date concern the printing of the chaplet and the medal — an imprimatur of 8 March 1932 and four approvals abroad in 1935 — and none of them is a judgment on the apparitions. The archdiocesan decree of 16 June 2023 creates a study commission on the visionary's possible odour of sanctity and pronounces on nothing else. An arrangement composed here in 2026 has no approval and claims none."
             },
             {
               "kind": "note",
@@ -1278,7 +1394,7 @@
       "title": "Decreto de Criação da Comissão de Estudos Ir. Amália de Jesus Flagelado",
       "url": "https://www.arquidiocesecampinas.com.br/wp-content/uploads/2023/06/DECRETO-COMISS%C3%83O-DE-ESTUDOS-IR.-AM%C3%81LIA.pdf",
       "publisher": "Arquidiocese de Campinas",
-      "publisherNote": "Primary diocesan document: scanned PDF of the decree signed by Archbishop João Inácio Müller and chancellor Pe. Emerson de Almeida Amaral, dated 16 June 2023 (Chancery: Livro XXXII dos Atos de Governo, Prot. 106). The one primary Church document located for this dataset; its recitals also attest her birth data, the 1928 Institute founding and the 1952 Decretum Laudis.",
+      "publisherNote": "Primary diocesan document: scanned PDF of the decree signed by Archbishop João Inácio Müller and chancellor Pe. Emerson de Almeida Amaral, dated 16 June 2023 (Chancery: Livro XXXII dos Atos de Governo, Prot. 106). One of the two primary Church documents read for this dataset, with the note Prot. 107/2023; its recitals also attest her birth data, the 1928 Institute founding and the 1952 Decretum Laudis.",
       "type": "official"
     },
     {
@@ -1294,7 +1410,7 @@
       "title": "\"A Santa de Campinas\": irmã Amalia de Jesus Flagelado e a experiência visionária no Brasil",
       "url": "https://periodicoseletronicos.ufma.br/index.php/rbhr/article/view/27185",
       "publisher": "Revista Brasileira de História das Religiões (UFMA)",
-      "publisherNote": "Peer-reviewed academic article by Magno Francisco de Jesus Santos (UFRN), v. 18, n. 53, p. 1–16, May–Aug 2025, DOI 10.18764/1983-2850v18n53e27185. Works from the 1928–1929 São Paulo press (Diário Nacional, Correio Paulistano, A Tribuna, A Manhã) and from the 1917 Code of Canon Law. The strongest independent source located: it records Bishop Barreto's 1928 press declarations, the apostolic nuncio's May 1929 visit, and — with a bibliographic citation and a quotation — Barreto's imprimatur for Licções de Jesus Victima (Campinas, 1933). It describes no canonical inquiry and no Roman act.",
+      "publisherNote": "Peer-reviewed academic article by Magno Francisco de Jesus Santos (UFRN), v. 18, n. 53, p. 1–16, May–Aug 2025, DOI 10.18764/1983-2850v18n53e27185. Works from the 1928–1929 São Paulo press (Diário Nacional, Correio Paulistano, A Tribuna, A Manhã) and from the 1917 Code of Canon Law. It records Bishop Barreto's 1928 press declarations, the apostolic nuncio's May 1929 visit, and — with a bibliographic citation and a quotation — Barreto's imprimatur for Licções de Jesus Victima (Campinas, 1933). It says that the Holy See sent the nuncio in May 1929 and that “o processo foi encerrado” (the process was closed); it does not mention the Holy Office ruling of 1935.",
       "type": "academic"
     },
     {
@@ -1382,7 +1498,7 @@
       "title": "No silêncio da clausura: videntes de aparições marianas no Brasil (1928-1937)",
       "url": "https://periodicos.pucpr.br/dialogoeducacional/article/view/25694",
       "publisher": "Revista Diálogo Educacional (PUCPR)",
-      "publisherNote": "Peer-reviewed academic article by Magno Francisco de Jesus Santos (UFRN), v. 19, n. 63, p. 1397–1417, Oct–Dec 2019 — the same historian as the 2025 RBHR study, here comparing Campinas with Cimbres (1936). Evidentially the most important source located after the 2023 decree: it is the only one consulted that DATES the episcopal act on the devotion (imprimatur of 8 March 1932 for the Chaplet and Medal of Tears) and that names the foreign approvals of 1935 individually, with granting authority, see and — for Sopron — a protocol number. It works from the 1929 Campinas and São Paulo press and from the depositions taken from the visionaries in the diocesan verification of the reports. It reproduces none of those acts, and states that the messages and the devotion have still not been approved by the Holy See. Cited by its landing page at the journal rather than by its DOI (10.7213/1981-416X.19.063.DS04, recorded here so the stable identifier is not lost): a DOI is a redirect, the Internet Archive captures the redirect and not the article, and this reference sat unarchivable for that reason while being the strongest source in the dataset. The landing page carries the article and can be, and now is, snapshotted.",
+      "publisherNote": "Peer-reviewed academic article by Magno Francisco de Jesus Santos (UFRN), v. 19, n. 63, p. 1397–1417, Oct–Dec 2019 — the same historian as the 2025 RBHR study, here comparing Campinas with Cimbres (1936). It is the only source consulted that DATES the episcopal act on the devotion (imprimatur of 8 March 1932 for the Chaplet and Medal of Tears) and that names the foreign approvals of 1935 individually, with granting authority, see and — for Sopron — a protocol number. It works from the 1929 Campinas and São Paulo press and from the depositions taken from the visionaries in the diocesan verification of the reports. It reproduces none of those acts, and states that the messages and the devotion have still not been approved by the Holy See; it does not mention the Holy Office ruling of 1935. Cited by its landing page at the journal rather than by its DOI (10.7213/1981-416X.19.063.DS04, recorded here so the stable identifier is not lost): a DOI is a redirect, the Internet Archive captures the redirect and not the article, and this reference sat unarchivable for that reason while being one of the strongest sources in the dataset. The landing page carries the article and can be, and now is, snapshotted.",
       "type": "academic"
     },
     {
@@ -1398,7 +1514,7 @@
       "title": "Bispos de Campinas",
       "url": "https://arquidiocesecampinas.com/clero_/bispos-de-campinas/",
       "publisher": "Arquidiocese de Campinas",
-      "publisherNote": "The archdiocese's own list of its bishops, used for the institutional frame around the reports: the diocese was erected by Pius X on 7 June 1908 and installed on 1 November 1908 under its first bishop, João Batista Corrêa Nery, and was raised to a metropolitan see in 1958.",
+      "publisherNote": "The archdiocese's own list of its bishops with their years in office, used for the succession: João Batista Corrêa Nery 1908–1920, Francisco de Campos Barreto 1920–1941. As consulted on 26 December 2026 it does not give the dates on which the see was erected or elevated.",
       "type": "web"
     },
     {
@@ -1406,7 +1522,7 @@
       "title": "Dom João Inácio Müller nomeia Comissão de Estudos “Irmã Amália de Jesus Flagelado”. Publica, também, nota a respeito da devoção ao título “Virgo Lacrimarum”",
       "url": "https://www.arquidiocesecampinas.com.br/dom-joao-inacio-muller-nomeia-comissao-de-estudos-irma-amalia-de-jesus-flagelado-sob-o-possivel-processo-de-beatificacao-de-acordo-com-o-direito-da-igreja-publica-tambem-nota-a-respeito-da-devoc/",
       "publisher": "Arquidiocese de Campinas",
-      "publisherNote": "The archdiocese's own announcement of the 16 June 2023 decree, and of a note published alongside it on the devotion to the title “Virgo Lacrimarum”. Cited for the announcement's existence: its text was never read. Re-checked on 1 September 2026 and the position is worse than link rot. The URL returns 404; the Internet Archive holds no capture of it, and none of anything on that domain matching “amalia”; and the archdiocesan site's own search API returns nothing for “Amália”, “Flagelado” or “beatificação” — while the same query for “Müller” and for “comissão” returns results, so the search works and the absence is real. The archdiocese no longer publishes anything about Sister Amália. The URL is kept as the citation of record, because it is what was consulted; it is not retrievable today by any route tried. The decree PDF itself is a separate reference and is still live.",
+      "publisherNote": "The archdiocese's own announcement of the 16 June 2023 decree and of the note on the title “Virgo Lacrimarum” published with it. The article itself was never read: the URL returned 404 on 5 August and 1 September 2026, and no Internet Archive capture was found. It is kept only as the record of the announcement. The note it announces is still on the archdiocese's server and is cited separately (Prot. 107/2023).",
       "type": "news"
     },
     {
@@ -1430,7 +1546,7 @@
       "title": "A profecia de Nossa Senhora das Lágrimas para o Brasil — prof. Raphael Tonon",
       "url": "https://youtu.be/iZOHoERKdlI",
       "publisher": "Centro Dom Bosco (YouTube)",
-      "publisherNote": "Devotional commentary — sympathetic perspective. Lecture (≈ 19,300 words transcribed) by Raphael Tonon, historian and catechist, whom the 16 June 2023 archdiocesan decree names as a cooperator of the study commission on Sister Amália: he speaks as a devotee and researcher of the case, not for the archdiocese. Read together with the two podcasts below as ONE position stated three times, not three attestations. Used only for what the devotional tradition holds and for the archival leads it names; every dated claim taken from it is labelled as his, and none of the acts he describes was reproduced by him or located elsewhere. Transcript preserved in the cronologia archive (lagrimas-tonon-profecia-brasil).",
+      "publisherNote": "Devotional commentary — sympathetic perspective. Lecture (≈ 19,300 words transcribed) by Raphael Tonon, historian and catechist, whom the 16 June 2023 archdiocesan decree names as a cooperator of the study commission on Sister Amália: he speaks as a devotee and researcher of the case, not for the archdiocese. Read together with the two podcasts below as ONE position stated three times, not three attestations. Used only for what the devotional tradition holds and for the archival leads it names; every dated claim taken from it is labelled as his, and he reproduces none of the acts he describes. Two of them, a Holy Office decree and an apostolic visitor, are now documented by Moura (2025). Transcript preserved in the cronologia archive (lagrimas-tonon-profecia-brasil).",
       "type": "video"
     },
     {
@@ -1528,6 +1644,14 @@
       "publisher": "Universidade Católica de Santos (UNISANTOS)",
       "publisherNote": "Master's dissertation in education by João Pereira Lopes, 2021, on a school run by the Missionárias de Jesus Crucificado in Santos. It quotes two records from inside the congregation on the suppression of the devotion: the 1935 Livro Tombo of the Santos house (f. 31v) and the congregation's own 1998 history (p. 89). It also carries that history's account of the first sisters. The pages cited here (pp. 38–41 and 81–84) were read; the two records it quotes were not seen.",
       "type": "academic"
+    },
+    {
+      "id": "catholic-hierarchy-campinas",
+      "title": "Archdiocese of Campinas",
+      "url": "https://www.catholic-hierarchy.org/diocese/dcmps.html",
+      "publisher": "Catholic-Hierarchy.org",
+      "type": "database",
+      "publisherNote": "Reference database of Catholic dioceses — used only for the dates of the see: erected 7 June 1908, elevated to an archdiocese 19 April 1958."
     }
   ]
 }
