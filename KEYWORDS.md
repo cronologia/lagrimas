@@ -36,6 +36,8 @@ Chagado", "Jesús Maniatado" in es, "Jesus Bound" in en).
   Crucificado" (unaccented/old orthography)
 - Dom Francisco de Campos Barreto (bishop of Campinas 1920–1941; also
   "D. Francisco de Campos Barreto", "Bispo de Campinas")
+- Irmã Benedetta (Benedicta) Mello — the second sister named in the Holy Office
+  letters of 1935 and 1937
 - Maria Villac / Madre Maria do Calvário (foundress)
 - Dom João Inácio Müller ("Joao Inacio Muller"; archbishop, 2023 decree)
 - Arquidiocese de Campinas (Diocese de Campinas before 1958)
@@ -89,7 +91,9 @@ by this dataset. Listing them is not asserting that they contain anything.
   Institute's own periodical of the period, in which Tonon says Barreto
   authorised the sisters to publish the apparition narrative with the people
   involved reduced to initials. No holding library was identified.
-- **Correio Popular** (Campinas, 1929) — quoted at length by Santos (2019),
+- **Correio Popular** (Campinas; Santos prints 14 November 1929, but the
+  nuncio's letter of 23 November 1928 already refers to that paper's interview,
+  so probably 1928 — check the issue) — quoted at length by Santos (2019),
   including Barreto's own description of the phenomena and a reference to an
   attestation by Dr. Falcão de Miranda "que se acha em poder de d. Barreto".
 - **Nihil obstat nº 924/1935**, Ansgarus Borsiczky, diocesan censor, **Sopron**
@@ -114,17 +118,14 @@ by this dataset. Listing them is not asserting that they contain anything.
   Note that the date to search for may be wrong: Santos (2019) dates the
   imprimatur on the chaplet and medal to **8 de março de 1932**, and one
   devotional site and Tonon both give 1932 as well.
-- **"Virgo Lacrimarum"**: the Archdiocese of Campinas published a note on the
-  devotion to this title alongside the 16 June 2023 commission decree — its own
-  article headline says so — but the article URL returned HTTP 404 on
-  2026-08-05 after a site migration, the archdiocesan site's own search returns
-  nothing for the phrase, no PDF of it was found under `wp-content/uploads`,
-  and web.archive.org was rate-limited (429) on both attempts. The note's text,
-  date and protocol number are therefore UNREAD, not absent.
-- "Lourenço Zeller" + Campinas: the man is real and well documented as a
-  Benedictine (b. Riedlingen 1873, titular bishop of Dorylæum 7 Jan 1939,
-  d. Belém 1 Sep 1945, buried in the Rio monastery cloister), but nothing
-  outside the three videos connects him to the Campinas case, to an apostolic
-  visitation in 1935, or to a Holy Office decree.
+- **"Virgo Lacrimarum"**: no longer a zero. The note is Prot. 107/2023, 16 June
+  2023, a scanned PDF whose filename has none of these words
+  (`NOTA-N.-SRA.-DAS-LÁGRIMAS-E-CRIAÇÃO-DA-COMISSÃO.pdf`). Search a WordPress
+  media library by upload date, not only by keyword.
+- "Lourenço Zeller" + Campinas: no longer a zero. Moura (RBHR 2025), citing
+  Capelato 2011, places him there as apostolic visitor on 19–23 July 1936. The
+  Holy Office letter of 25 March 1935 prints the intended visitor as "P. Abate
+  Lorenzo Flever, di Treviri". Search terms for the ruling: "Santo Ofício",
+  "S. Offizio", "feria IV", "da riprovarsi", "Benedetta/Benedicta Mello".
 - catholic-hierarchy.org URL for Barreto is `bcambar.html` (not `bbarr.html`);
   the site returned 429 during this pass, so allow for rate limiting.

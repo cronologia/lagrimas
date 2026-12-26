@@ -156,8 +156,9 @@ byte-identical to a build without the feature. Shapes are shown in
   closed enum (`STATUS_GLYPH`) and is deliberately EXCLUDED from the
   `approvalLadder` entry in `SUBTREE_TRANSLATABLE` — translating it would turn
   `favourable` into `Investigado` and break only the localized build. For this
-  repo the finding is an absence: no Church judgment on the Campinas apparitions
-  themselves has been located, and the 16 June 2023 decree concerns Sister
+  repo the finding is a NEGATIVE Roman ruling: the Holy Office decree of 23
+  January 1935, renewed 25 February 1937 (`rbhr-moura-2025`), is the last rung.
+  The 16 June 2023 decree concerns Sister
   Amália's possible beatification cause, not the apparitions, so it appears only
   in the ladder's intro prose saying exactly that — never as a rung. The two
   imprimatur rungs (1933; 1932 and the 1935 foreign approvals) are `adjacent`
@@ -357,9 +358,11 @@ perspective) govern everything here. Subject-specific rules for THIS repo:
 2. **Chaplet approval ≠ apparition approval.** The imprimatur/authorization
    devotional literature reports for 1931 concerns *publication of prayers
    and writings*; it is not a declaration of supernaturality. Never let one
-   stand in for the other. As of the bootstrap (2026-08-05) NO Church
-   judgment on the apparitions themselves has been located — if you find one,
-   cite the document itself, not a retelling.
+   stand in for the other. The one judgment located on the apparitions
+   themselves is negative: the Holy Office decree of 23 January 1935, renewed
+   25 February 1937, read in Moura's 2025 transcription. Quote its qualifier
+   "come è proposta" with it. The `chaplet` and `novena` pages must keep that
+   ruling at the top, before the prayers (owner's decision, lagrimas#27).
 3. **The devotional chain is derivative.** Canção Nova, Coroa das Lágrimas
    Oficial, the blogs and both Wikipedias largely recycle one another without
    citing documents. Label provenance in `publisherNote`; prefer the

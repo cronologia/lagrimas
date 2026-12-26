@@ -19,16 +19,22 @@ as fact. Two things are kept strictly separate:
 - the **devotion's publications** (devotional literature reports a 1931
   authorization/imprimatur by Bishop Francisco de Campos Barreto — the
   document itself has not been located), and
-- any **judgment on the apparitions themselves** — none has been located.
+- the **judgment on the apparitions themselves** — negative: on 23 January 1935
+  the Holy Office found no supernatural character in the reported revelations
+  and reproved the new devotion "as it is proposed", renewing the ruling on
+  25 February 1937. Known here from Moura (RBHR, 2025), who transcribes the
+  nunciature papers; the folios have not been seen.
 
-The one primary Church document in the dataset is the Archdiocese of
-Campinas' decree of **16 June 2023** creating a study commission on Sister
-Amália's possible "odor of sanctity", toward the *possible* opening of a
-beatification cause. It makes no pronouncement on the apparitions.
+The two primary Church documents read for the dataset are the Archdiocese of
+Campinas' decree (Prot. 106) and note (Prot. 107/2023), both of **16 June
+2023**. The decree creates a study commission on Sister Amália's possible
+"odor of sanctity", toward the *possible* opening of a beatification cause.
+Neither makes a pronouncement on the apparitions.
 
 ## The two text pages
 
-Beside the chronology the site publishes two subpages, in all three locales:
+Beside the chronology the site publishes two subpages, in all three locales.
+Both open with the 1935 Holy Office ruling, before the prayers:
 
 - **`/{lang}/chaplet/`** — the text of the Chaplet of Tears, quoted in
   Portuguese with a working translation, laid out to be prayed straight
